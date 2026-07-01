@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="627" viewBox="0 0 1200 627" role="img" aria-labelledby="title desc">
+  <title id="title">LinkedIn Featured card for Trace Lab</title>
+  <desc id="desc">A proof card for creator workflow and source-trace evidence.</desc>
+  <rect width="1200" height="627" fill="#090b0d"/>
+  <rect x="72" y="70" width="1056" height="487" fill="#101416" stroke="#344449"/>
+  <path d="M72 176h1056M72 282h1056M72 388h1056M424 70v487M776 70v487" stroke="#24363a"/>
+  <text x="108" y="134" fill="#6fe8ff" font-family="SFMono-Regular, Consolas, monospace" font-size="24">TRACE ROOM</text>
+  <text x="108" y="225" fill="#edf6f2" font-family="Inter, Arial, sans-serif" font-size="52" font-weight="700">Creator workflows with source rows.</text>
+  <text x="108" y="306" fill="#9aa9a5" font-family="Inter, Arial, sans-serif" font-size="28">TrendAtlas routes public creator signals into ranked angles,</text>
+  <text x="108" y="346" fill="#9aa9a5" font-family="Inter, Arial, sans-serif" font-size="28">competitor context, and brief spines.</text>
+  <text x="108" y="468" fill="#ffce73" font-family="SFMono-Regular, Consolas, monospace" font-size="22">Local package ready / public upload pending</text>
+  <text x="108" y="514" fill="#edf6f2" font-family="SFMono-Regular, Consolas, monospace" font-size="24">Proof: README + QA screenshot + root-clean package</text>
+</svg>

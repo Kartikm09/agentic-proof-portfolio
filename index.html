@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="dark">
+    <title>Kartik Mishra - Agentic Proof Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <canvas id="proof-canvas" aria-hidden="true"></canvas>
+    <header class="topbar">
+      <a class="brand" href="#origin" aria-label="Go to portfolio origin">
+        <span>KM</span>
+        <b>Kartikm09</b>
+      </a>
+      <nav aria-label="Portfolio scenes">
+        <a href="#origin">Origin</a>
+        <a href="#workflow">Workflow</a>
+        <a href="#trace-lab">Trace Lab</a>
+        <a href="#eval-room">Eval Room</a>
+        <a href="#human-gate">Human Gate</a>
+        <a href="#repo-wall">Repo Wall</a>
+        <a href="#inspection">Inspection</a>
+      </nav>
+      <div class="scroll-meter" aria-hidden="true"><span id="scroll-progress"></span></div>
+    </header>
+
+    <main>
+      <section id="origin" class="scene scene--origin" data-route="origin">
+        <div class="scene__copy">
+          <p class="eyebrow">Proof-backed AI workflow portfolio</p>
+          <h1>Kartik Mishra builds AI workflow systems that show their work.</h1>
+          <p id="origin-copy" class="lede">Loading evidence source...</p>
+          <div class="route-strip" id="route-strip"></div>
+        </div>
+        <aside class="mission-card">
+          <img src="assets/cards/github-readme-hero.svg" alt="Evaluation Ops Lab proof-console card">
+          <div id="mission-stats" class="stats-grid"></div>
+          <div id="entry-items" class="entry-proof"></div>
+        </aside>
+      </section>
+
+      <section id="workflow" class="scene scene--workflow" data-route="workflow">
+        <div class="section-head">
+          <p class="eyebrow">Agent-tech workflow</p>
+          <h2>Problems become agent systems, then proof, then reviewed outputs.</h2>
+        </div>
+        <div class="workflow-rail" id="workflow-rail" aria-label="Agent-tech workflow stages"></div>
+      </section>
+
+      <section id="trace-lab" class="scene" data-route="trace-lab">
+        <div class="section-head">
+          <p class="eyebrow">Trace Lab</p>
+          <h2>Creator and workflow evidence with source rows.</h2>
+        </div>
+        <div class="split-proof">
+          <img src="assets/cards/trace-lab-card.svg" alt="Trace Lab public proof card">
+          <div id="trace-items" class="proof-stack"></div>
+        </div>
+      </section>
+
+      <section id="eval-room" class="scene" data-route="eval-room">
+        <div class="section-head">
+          <p class="eyebrow">Evaluation and red-team work</p>
+          <h2>Checks, boundaries, and reviewable outputs before claims.</h2>
+        </div>
+        <div id="eval-items" class="card-grid"></div>
+      </section>
+
+      <section id="human-gate" class="scene" data-route="human-gate">
+        <div class="section-head">
+          <p class="eyebrow">Human Review Gate</p>
+          <h2>Automation that keeps approval points visible.</h2>
+        </div>
+        <div class="split-proof split-proof--reverse">
+          <img src="assets/cards/human-review-card.svg" alt="Human review public proof card">
+          <div id="human-items" class="proof-stack"></div>
+        </div>
+      </section>
+
+      <section id="repo-wall" class="scene" data-route="repo-wall">
+        <div class="section-head">
+          <p class="eyebrow">Repo Evidence Wall</p>
+          <h2>Local tools that package, audit, and explain public proof.</h2>
+        </div>
+        <div id="repo-items" class="repo-wall"></div>
+      </section>
+
+      <section id="inspection" class="scene scene--inspection" data-route="inspection">
+        <div class="section-head">
+          <p class="eyebrow">Inspection Surface</p>
+          <h2>Portfolio claims stay tied to evidence.</h2>
+        </div>
+        <div class="inspection-grid">
+          <img src="assets/screenshots/evaluation-ops-lab-filter-detail.png" alt="Evaluation Ops Lab detail drawer screenshot">
+          <div>
+            <h3>Current boundary</h3>
+            <ul id="boundaries"></ul>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <span id="footer-proof">Rendered from data/evidence.json</span>
+      <a href="data/evidence.json">Open evidence dataset</a>
+    </footer>
+
+    <script src="app.js" defer></script>
+  </body>
+</html>

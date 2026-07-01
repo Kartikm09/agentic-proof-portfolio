@@ -1,0 +1,204 @@
+{
+  "checked_at": "2026-06-24T14:25:15.785Z",
+  "url": "http://127.0.0.1:8069/",
+  "desktop": {
+    "title": "Kartik Mishra - Agentic Proof Portfolio",
+    "proofItemsAttr": 14,
+    "roomsAttr": 5,
+    "proofCards": 14,
+    "scenes": 7,
+    "workflowStages": 5,
+    "workflowTextVisible": true,
+    "navLinks": 7,
+    "activeNavLinks": 1,
+    "scrollMeterVisible": true,
+    "horizontalOverflow": false,
+    "scrollWidth": 1280,
+    "clientWidth": 1280,
+    "canvasWidth": 1280,
+    "canvasHeight": 720,
+    "canvasNonBlankPixels": 1012,
+    "images": [
+      {
+        "src": "assets/cards/github-readme-hero.svg",
+        "complete": true,
+        "naturalWidth": 1200,
+        "alt": "Evaluation Ops Lab proof-console card"
+      },
+      {
+        "src": "assets/cards/trace-lab-card.svg",
+        "complete": true,
+        "naturalWidth": 1200,
+        "alt": "Trace Lab public proof card"
+      },
+      {
+        "src": "assets/cards/human-review-card.svg",
+        "complete": true,
+        "naturalWidth": 1200,
+        "alt": "Human review public proof card"
+      },
+      {
+        "src": "assets/screenshots/evaluation-ops-lab-filter-detail.png",
+        "complete": true,
+        "naturalWidth": 1280,
+        "alt": "Evaluation Ops Lab detail drawer screenshot"
+      }
+    ],
+    "sameOriginBrokenLinks": [],
+    "boundaryVisible": true,
+    "originCopyVisible": true,
+    "unsupportedPositiveClaim": false
+  },
+  "evalRoute": {
+    "title": "Kartik Mishra - Agentic Proof Portfolio",
+    "proofItemsAttr": 14,
+    "roomsAttr": 5,
+    "proofCards": 14,
+    "scenes": 7,
+    "workflowStages": 5,
+    "workflowTextVisible": true,
+    "navLinks": 7,
+    "activeNavLinks": 1,
+    "scrollMeterVisible": true,
+    "horizontalOverflow": false,
+    "scrollWidth": 1280,
+    "clientWidth": 1280,
+    "canvasWidth": 1280,
+    "canvasHeight": 720,
+    "canvasNonBlankPixels": 1012,
+    "images": [
+      {
+        "src": "assets/cards/github-readme-hero.svg",
+        "complete": true,
+        "naturalWidth": 1200,
+        "alt": "Evaluation Ops Lab proof-console card"
+      },
+      {
+        "src": "assets/cards/trace-lab-card.svg",
+        "complete": true,
+        "naturalWidth": 1200,
+        "alt": "Trace Lab public proof card"
+      },
+      {
+        "src": "assets/cards/human-review-card.svg",
+        "complete": true,
+        "naturalWidth": 1200,
+        "alt": "Human review public proof card"
+      },
+      {
+        "src": "assets/screenshots/evaluation-ops-lab-filter-detail.png",
+        "complete": true,
+        "naturalWidth": 1280,
+        "alt": "Evaluation Ops Lab detail drawer screenshot"
+      }
+    ],
+    "sameOriginBrokenLinks": [],
+    "boundaryVisible": true,
+    "originCopyVisible": true,
+    "unsupportedPositiveClaim": false
+  },
+  "mobile": {
+    "title": "Kartik Mishra - Agentic Proof Portfolio",
+    "proofItemsAttr": 14,
+    "roomsAttr": 5,
+    "proofCards": 14,
+    "scenes": 7,
+    "workflowStages": 5,
+    "workflowTextVisible": true,
+    "navLinks": 7,
+    "activeNavLinks": 1,
+    "scrollMeterVisible": true,
+    "horizontalOverflow": false,
+    "scrollWidth": 390,
+    "clientWidth": 390,
+    "canvasWidth": 390,
+    "canvasHeight": 844,
+    "canvasNonBlankPixels": 1044,
+    "images": [
+      {
+        "src": "assets/cards/github-readme-hero.svg",
+        "complete": true,
+        "naturalWidth": 1200,
+        "alt": "Evaluation Ops Lab proof-console card"
+      },
+      {
+        "src": "assets/cards/trace-lab-card.svg",
+        "complete": true,
+        "naturalWidth": 1200,
+        "alt": "Trace Lab public proof card"
+      },
+      {
+        "src": "assets/cards/human-review-card.svg",
+        "complete": true,
+        "naturalWidth": 1200,
+        "alt": "Human review public proof card"
+      },
+      {
+        "src": "assets/screenshots/evaluation-ops-lab-filter-detail.png",
+        "complete": true,
+        "naturalWidth": 1280,
+        "alt": "Evaluation Ops Lab detail drawer screenshot"
+      }
+    ],
+    "sameOriginBrokenLinks": [],
+    "boundaryVisible": true,
+    "originCopyVisible": true,
+    "unsupportedPositiveClaim": false
+  },
+  "reducedMotion": {
+    "title": "Kartik Mishra - Agentic Proof Portfolio",
+    "proofItemsAttr": 14,
+    "roomsAttr": 5,
+    "proofCards": 14,
+    "scenes": 7,
+    "workflowStages": 5,
+    "workflowTextVisible": true,
+    "navLinks": 7,
+    "activeNavLinks": 1,
+    "scrollMeterVisible": true,
+    "horizontalOverflow": false,
+    "scrollWidth": 390,
+    "clientWidth": 390,
+    "canvasWidth": 390,
+    "canvasHeight": 844,
+    "canvasNonBlankPixels": 1041,
+    "images": [
+      {
+        "src": "assets/cards/github-readme-hero.svg",
+        "complete": true,
+        "naturalWidth": 1200,
+        "alt": "Evaluation Ops Lab proof-console card"
+      },
+      {
+        "src": "assets/cards/trace-lab-card.svg",
+        "complete": true,
+        "naturalWidth": 1200,
+        "alt": "Trace Lab public proof card"
+      },
+      {
+        "src": "assets/cards/human-review-card.svg",
+        "complete": true,
+        "naturalWidth": 1200,
+        "alt": "Human review public proof card"
+      },
+      {
+        "src": "assets/screenshots/evaluation-ops-lab-filter-detail.png",
+        "complete": true,
+        "naturalWidth": 1280,
+        "alt": "Evaluation Ops Lab detail drawer screenshot"
+      }
+    ],
+    "sameOriginBrokenLinks": [],
+    "boundaryVisible": true,
+    "originCopyVisible": true,
+    "unsupportedPositiveClaim": false
+  },
+  "errors": [],
+  "screenshots": {
+    "desktop": "REPO_ROOT/outputs/agentic-proof-portfolio-prototype-2026-06-24/screenshots/prototype-desktop-origin-1280x720.png",
+    "evalRoute": "REPO_ROOT/outputs/agentic-proof-portfolio-prototype-2026-06-24/screenshots/prototype-desktop-eval-room-1280x720.png",
+    "mobile": "REPO_ROOT/outputs/agentic-proof-portfolio-prototype-2026-06-24/screenshots/prototype-mobile-origin-390x844.png",
+    "reducedMotion": "REPO_ROOT/outputs/agentic-proof-portfolio-prototype-2026-06-24/screenshots/prototype-mobile-reduced-motion-390x844.png"
+  },
+  "pass": true
+}

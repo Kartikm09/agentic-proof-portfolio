@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+  <title id="title">Evaluation Ops Lab README hero</title>
+  <desc id="desc">A proof-console card for Kartik Mishra's data-bound AI evaluation portfolio.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#080b0d"/>
+      <stop offset="1" stop-color="#111719"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" x2="1">
+      <stop offset="0" stop-color="#6fe8ff"/>
+      <stop offset="0.55" stop-color="#8cffc7"/>
+      <stop offset="1" stop-color="#ffce73"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="420" fill="url(#bg)"/>
+  <path d="M0 0h1200v420H0z" fill="none" stroke="#223137"/>
+  <g opacity=".24" stroke="#d4e7e4">
+    <path d="M80 0v420M160 0v420M240 0v420M320 0v420M400 0v420M480 0v420M560 0v420M640 0v420M720 0v420M800 0v420M880 0v420M960 0v420M1040 0v420M1120 0v420"/>
+    <path d="M0 70h1200M0 140h1200M0 210h1200M0 280h1200M0 350h1200"/>
+  </g>
+  <rect x="52" y="48" width="1096" height="324" rx="0" fill="#0d1214" stroke="#2b4247"/>
+  <rect x="52" y="48" width="1096" height="5" fill="url(#edge)"/>
+  <text x="92" y="104" fill="#8cffc7" font-family="SFMono-Regular, Consolas, monospace" font-size="20">EVALUATION OPS LAB</text>
+  <text x="92" y="168" fill="#edf6f2" font-family="Inter, Arial, sans-serif" font-size="46" font-weight="700">AI workflow systems that show their work.</text>
+  <text x="92" y="216" fill="#9aa9a5" font-family="Inter, Arial, sans-serif" font-size="24">Data-bound proof console for evaluation, red-team QA, creator workflow checks,</text>
+  <text x="92" y="250" fill="#9aa9a5" font-family="Inter, Arial, sans-serif" font-size="24">human review gates, and repo-ready automation evidence.</text>
+  <g font-family="SFMono-Regular, Consolas, monospace" font-size="18">
+    <rect x="92" y="300" width="142" height="42" fill="#11191b" stroke="#2f5355"/>
+    <text x="116" y="327" fill="#6fe8ff">14 proofs</text>
+    <rect x="254" y="300" width="130" height="42" fill="#11191b" stroke="#2f5355"/>
+    <text x="278" y="327" fill="#8cffc7">5 rooms</text>
+    <rect x="404" y="300" width="180" height="42" fill="#11191b" stroke="#2f5355"/>
+    <text x="428" y="327" fill="#ffce73">QA passed</text>
+  </g>
+  <text x="908" y="328" fill="#edf6f2" font-family="SFMono-Regular, Consolas, monospace" font-size="26">Kartikm09</text>
+</svg>

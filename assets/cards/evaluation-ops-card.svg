@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="627" viewBox="0 0 1200 627" role="img" aria-labelledby="title desc">
+  <title id="title">LinkedIn Featured card for Evaluation Ops Lab</title>
+  <desc id="desc">A concise proof card for the Evaluation Ops Lab portfolio.</desc>
+  <rect width="1200" height="627" fill="#080b0d"/>
+  <g opacity=".18" stroke="#d4e7e4">
+    <path d="M0 78h1200M0 156h1200M0 234h1200M0 312h1200M0 390h1200M0 468h1200M0 546h1200"/>
+    <path d="M100 0v627M200 0v627M300 0v627M400 0v627M500 0v627M600 0v627M700 0v627M800 0v627M900 0v627M1000 0v627M1100 0v627"/>
+  </g>
+  <rect x="70" y="72" width="1060" height="483" fill="#101719" stroke="#365257"/>
+  <rect x="70" y="72" width="1060" height="6" fill="#8cffc7"/>
+  <text x="108" y="142" fill="#8cffc7" font-family="SFMono-Regular, Consolas, monospace" font-size="24">PUBLIC PROOF PORTFOLIO</text>
+  <text x="108" y="230" fill="#edf6f2" font-family="Inter, Arial, sans-serif" font-size="58" font-weight="700">Evaluation Ops Lab</text>
+  <text x="108" y="294" fill="#9aa9a5" font-family="Inter, Arial, sans-serif" font-size="30">A data-bound portfolio for AI evaluation, automation,</text>
+  <text x="108" y="336" fill="#9aa9a5" font-family="Inter, Arial, sans-serif" font-size="30">human review gates, and repo evidence.</text>
+  <g font-family="SFMono-Regular, Consolas, monospace" font-size="22">
+    <text x="108" y="438" fill="#6fe8ff">14 proof cards</text>
+    <text x="340" y="438" fill="#8cffc7">5 evidence rooms</text>
+    <text x="612" y="438" fill="#ffce73">browser QA passed</text>
+  </g>
+  <text x="108" y="510" fill="#edf6f2" font-family="SFMono-Regular, Consolas, monospace" font-size="28">Kartik Mishra / Kartikm09</text>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="627" viewBox="0 0 1200 627" role="img" aria-labelledby="title desc">
+  <title id="title">LinkedIn Featured card for Human Review Gate</title>
+  <desc id="desc">A proof card for review-first automation and job workflow tooling.</desc>
+  <rect width="1200" height="627" fill="#080b0d"/>
+  <rect x="74" y="74" width="1052" height="479" fill="#111719" stroke="#3a4f50"/>
+  <circle cx="1018" cy="161" r="54" fill="none" stroke="#8cffc7" stroke-width="2"/>
+  <path d="M992 161l18 18 38-48" fill="none" stroke="#8cffc7" stroke-width="9"/>
+  <text x="112" y="142" fill="#8cffc7" font-family="SFMono-Regular, Consolas, monospace" font-size="24">HUMAN REVIEW GATE</text>
+  <text x="112" y="230" fill="#edf6f2" font-family="Inter, Arial, sans-serif" font-size="52" font-weight="700">Automation with approval points.</text>
+  <text x="112" y="304" fill="#9aa9a5" font-family="Inter, Arial, sans-serif" font-size="28">Safe Job Copilot supports job-fit scoring, draft review,</text>
+  <text x="112" y="344" fill="#9aa9a5" font-family="Inter, Arial, sans-serif" font-size="28">and manual application planning.</text>
+  <text x="112" y="468" fill="#ffce73" font-family="SFMono-Regular, Consolas, monospace" font-size="22">Boundary: no automatic job applications claimed</text>
+  <text x="112" y="514" fill="#edf6f2" font-family="SFMono-Regular, Consolas, monospace" font-size="24">Proof: public CLI + separate local web demo package</text>
+</svg>
